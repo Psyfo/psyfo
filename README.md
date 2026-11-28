@@ -3,30 +3,62 @@
 <p align="center">
   Senior Full Stack Engineer&nbsp;&middot;&nbsp;AI Engineering&nbsp;&middot;&nbsp;Distributed Systems
 </p>
+<p align="center">
+  Founder of <a href="https://afrogenitor.com"><b>Afrogenitor</b></a>, a Cape Town software engineering company
+</p>
 
 <p align="center">
+  <a href="https://afrogenitor.com" target="_blank">
+    <img src="https://img.shields.io/badge/Work%20with%20me-afrogenitor.com-1C6E51?labelColor=2A241E" alt="Work with me: afrogenitor.com" />
+  </a>
+  &nbsp;
+  <a href="mailto:contact@afrogenitor.com">
+    <img src="https://img.shields.io/badge/contact%40afrogenitor.com-2A241E?logo=maildotru&logoColor=EFE8DA" alt="Email contact@afrogenitor.com" />
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/sipho-mahlangu/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://mahlangu.dev" target="_blank">
+    <img src="https://img.shields.io/badge/mahlangu.dev-201F1F?logo=google-chrome&logoColor=44C3CF" alt="Personal site" />
   </a>
   &nbsp;
   <a href="https://github.com/Psyfo" target="_blank">
     <img src="https://img.shields.io/github/followers/psyfo?label=Follow&style=social" alt="GitHub followers" />
   </a>
-  &nbsp;
-  <a href="mailto:omotolamahlangu@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://mahlangu.dev" target="_blank">
-    <img src="https://img.shields.io/badge/mahlangu.dev-111827?logo=google-chrome&logoColor=white" alt="Website" />
+</p>
+
+<p align="center">
+  <a href="https://afrogenitor.com" target="_blank">
+    <img src="assets/afrogenitor-banner.svg" width="840" alt="Afrogenitor: systems that remember where they began. A Cape Town software engineering company. Senior engineering, on contract or embedded. Start a conversation at afrogenitor.com." />
   </a>
 </p>
 
 ---
 
+## Work with me
+
+Company work goes through **[Afrogenitor (Pty) Ltd](https://afrogenitor.com)**, the engineering company I founded in 2026. It designs and builds systems for teams who need to know where their data came from, how it changed, and why.
+
+| What | Where it fits |
+| --- | --- |
+| **Data and event systems** | Systems of record · integrations · real-time products |
+| **AI-native systems** | Assistants and agents · search over your own knowledge · decision support |
+| **Product engineering** | New products · rebuilds · a second team on a deadline |
+| **Platform and infrastructure** | Cloud and on-premises · a first platform · clean-up after an incident |
+
+Engagements: fixed-term contract, embedded senior engineer, or advisory and review. Cape Town, remote across EU and US hours.
+
+**[Start a conversation at afrogenitor.com →](https://afrogenitor.com/#contact)** or write to [contact@afrogenitor.com](mailto:contact@afrogenitor.com).
+
+This profile and [mahlangu.dev](https://mahlangu.dev) are the personal side: what I am building, and a place where students and early-career engineers can ask how to get replies from recruiters and companies.
+
+---
+
 ## About
 
-Senior full stack engineer with 10+ years designing and operating high-throughput, distributed systems in cloud-native environments. I specialise in event-driven architectures, real-time data platforms, and scalable backend systems. Currently focused on AI-enabled applications and agentic systems, combining large language models, knowledge-driven workflows, and solid backend platforms.
+Senior full stack engineer with 10+ years designing and operating high-throughput, distributed systems in cloud-native environments. I specialise in event-driven architectures, real-time data platforms, and scalable backend systems. Currently focused on AI-enabled applications and agentic systems, combining large language models, knowledge-driven workflows, and solid backend platforms. Since 2026 I do that work through Afrogenitor, on contract or embedded in client teams.
 
 **Client builds** (private repos, live sites): [carinapereira.com](https://carinapereira.com) · [lukhanyomdingi.co.za](https://lukhanyomdingi.co.za) · [miraclefertility.de](https://miraclefertility.de) · [watchdogmedia.co.za](https://watchdogmedia.co.za)
 
@@ -193,7 +225,8 @@ The Digital Ancestor: the customs of a continent, recorded for a generation rais
 
 ## Connect
 
-- Email: [omotolamahlangu@gmail.com](mailto:omotolamahlangu@gmail.com)
-- Website: [mahlangu.dev](https://mahlangu.dev)
+- Company: [afrogenitor.com](https://afrogenitor.com)
+- Email: [contact@afrogenitor.com](mailto:contact@afrogenitor.com)
+- Personal site: [mahlangu.dev](https://mahlangu.dev)
 - LinkedIn: [linkedin.com/in/sipho-mahlangu](https://www.linkedin.com/in/sipho-mahlangu/)
 <!-- markdownlint-enable MD033 -->
