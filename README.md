@@ -39,7 +39,7 @@
 
 ## Work with me
 
-Company work goes through **[Afrogenitor (Pty) Ltd](https://afrogenitor.com)**, the engineering company I founded in 2026. It designs and builds systems for teams who need to know where their data came from, how it changed, and why.
+Contract and embedded work goes through **[Afrogenitor (Pty) Ltd](https://afrogenitor.com)**, a software engineering company in Cape Town founded in 2026.
 
 | What | Where it fits |
 | --- | --- |
@@ -52,14 +52,11 @@ Engagements: fixed-term contract, embedded senior engineer, or advisory and revi
 
 **[Start a conversation at afrogenitor.com →](https://afrogenitor.com/#contact)** or write to [contact@afrogenitor.com](mailto:contact@afrogenitor.com).
 
-This profile and [mahlangu.dev](https://mahlangu.dev) are the personal side: what I am building, and a place where students and early-career engineers can ask how to get replies from recruiters and companies.
-
 ---
 
 ## About
 
-Senior full stack engineer with 10+ years designing and operating high-throughput, distributed systems in cloud-native environments. I specialise in event-driven architectures, real-time data platforms, and scalable backend systems. Currently focused on AI-enabled applications and agentic systems, combining large language models, knowledge-driven workflows, and solid backend platforms. Since 2026 I do that work through Afrogenitor, on contract or embedded in client teams.
-
+Senior full stack engineer with 10+ years designing and operating high-throughput, distributed systems in cloud-native environments. I specialise in event-driven architectures, real-time data platforms, and scalable backend systems. Currently focused on AI-enabled applications and agentic systems, combining large language models, knowledge-driven workflows, and solid backend platforms.
 **Client builds** (private repos, live sites): [carinapereira.com](https://carinapereira.com) · [lukhanyomdingi.co.za](https://lukhanyomdingi.co.za) · [miraclefertility.de](https://miraclefertility.de) · [watchdogmedia.co.za](https://watchdogmedia.co.za)
 
 <p align="center">
